@@ -1,9 +1,10 @@
 # 📊 Superstore Business Dashboard
 
 🔗 **Live demo:** https://hamid-superstore-dashboard.streamlit.app
+
 Interactive business dashboard built with Streamlit to analyze sales, profit, and customer performance using the Superstore dataset.
 
-<img width="1344" height="630" alt="image" src="https://github.com/user-attachments/assets/65a65478-c12c-4ad8-8379-5b5761b68224" />
+<img width="1305" height="567" alt="image" src="https://github.com/user-attachments/assets/b1e4c381-d354-4e49-b2ad-397f9ad666ef" />
 
 
 ## 📌 Objective
