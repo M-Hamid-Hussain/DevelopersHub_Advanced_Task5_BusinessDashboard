@@ -34,6 +34,8 @@ The dataset used is the Global Superstore dataset, which includes:
 ### 📈 Visualizations
 - Sales by Category  
 - Profit by Region  
+- Monthly Sales Trend  
+- Average Profit by Discount Level  
 
 ### 🏆 Top Customers
 - Top 5 customers based on total sales  
@@ -51,20 +53,18 @@ The dataset used is the Global Superstore dataset, which includes:
 
 ## 🚀 How to Run the Project
 1. Clone the repository
-2. Install required libraries:
-3. pip install pandas streamlit openpyxl plotly
-4. Run the app:
-5. streamlit run app.py
+2. Install the libraries: `pip install -r requirements.txt`
+3. Run the app: `streamlit run app.py`
 
-   
 ---
 
 ## 📁 Project Structure
-DevelopersHub_Task5_Business_Dashboard/
-│
+```
 ├── app.py
 ├── global_superstore_2016.xlsx
+├── requirements.txt
 └── README.md
+```
 
 ---
 
@@ -72,7 +72,7 @@ DevelopersHub_Task5_Business_Dashboard/
 
 - Sales and profit vary significantly across regions  
 - Technology category contributes highest sales  
-- A small group of customers generates a large portion of revenue  
+- The top 20% of customers (by name) generate about 30% of sales  
 
 ---
 
