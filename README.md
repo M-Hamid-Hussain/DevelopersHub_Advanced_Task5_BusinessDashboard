@@ -1,4 +1,6 @@
 # 📊 Superstore Business Dashboard
+
+🔗 **Live demo:** https://hamid-superstore-dashboard.streamlit.app
 Interactive business dashboard built with Streamlit to analyze sales, profit, and customer performance using the Superstore dataset.
 
 <img width="1344" height="630" alt="image" src="https://github.com/user-attachments/assets/65a65478-c12c-4ad8-8379-5b5761b68224" />
@@ -73,6 +75,7 @@ The dataset used is the Global Superstore dataset, which includes:
 - Sales and profit vary significantly across regions  
 - Technology category contributes highest sales  
 - The top 20% of customers (by name) generate about 30% of sales  
+- Order lines discounted above 20% lose money on average
 
 ---
 
